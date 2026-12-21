@@ -4,7 +4,7 @@ Emet lässt Sprachmodelle direkt auf deinem Gerät laufen, ohne Cloud und ohne K
 
 ## Download für den Mac
 
-**[Emet für Mac laden (1.0.72)](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.72/Emet-Mac-1.0.72-notarisiert.zip)**
+**[Emet für Mac laden](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip)**
 
 1. Zip entpacken
 2. `Emet.app` in den Ordner „Programme“ ziehen
@@ -14,8 +14,8 @@ Die App ist signiert und von Apple notarisiert. Voraussetzung: Mac mit Apple-Sil
 
 ## Emet auf dem Handy
 
-- iPhone und iPad: App Store (Link folgt)
-- Android: Google Play (Link folgt)
+- iPhone und iPad: [App Store](https://apps.apple.com/app/id6844931477)
+- Android: [Google Play](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
 In den Handy-Apps gibt es zusätzlich die Pro-Funktionen.
 
