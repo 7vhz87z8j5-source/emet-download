@@ -1,6 +1,6 @@
 # Emet – dein KI-Client, der lokal läuft
 
-Emet lässt Sprachmodelle direkt auf deinem Gerät laufen, ohne Cloud und ohne Konto. Deine Chats bleiben bei dir.
+Emet lässt Sprachmodelle direkt auf deinem Mac, iPhone, iPad oder Android-Gerät laufen: offline, ohne Konto, ohne Abo. **Deine Gespräche bleiben auf deinem Gerät.** Kein Tracking, keine Cloud-KI.
 
 ## Download für den Mac
 
@@ -8,21 +8,79 @@ Emet lässt Sprachmodelle direkt auf deinem Gerät laufen, ohne Cloud und ohne K
 
 1. Zip entpacken
 2. `Emet.app` in den Ordner „Programme“ ziehen
-3. Starten und ein Modell laden
+3. Starten und ein Modell laden (Emet schlägt passende Modelle für deinen Mac vor)
 
-Die App ist signiert und von Apple notarisiert. Voraussetzung: Mac mit Apple-Silicon-Chip (M1 oder neuer).
+Die App ist signiert und von Apple notarisiert. Voraussetzung: Mac mit Apple-Silicon-Chip (M1 oder neuer). Empfohlen sind 16 GB Arbeitsspeicher.
 
 ## Emet auf dem Handy
 
 - iPhone und iPad: [App Store](https://apps.apple.com/app/id6844931477)
 - Android: [Google Play](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
-In den Handy-Apps gibt es zusätzlich die Pro-Funktionen.
+Die Handy-Apps sind kostenlos nutzbar und haben zusätzlich Pro-Funktionen. Auf Wunsch verbinden sie sich mit deinem eigenen Mac, sodass dort ein größeres Modell antwortet.
+
+## Was Emet kann
+
+**Chatten und Arbeiten**
+- Chat mit lokalen Sprachmodellen, mit Denkmodus, Formeln, Tabellen und Code
+- Bilder und Fotos verstehen (mit Modellen, die Bilder können)
+- Dokumente lesen (PDF, Word, Excel, Text) und zusammenfassen
+- Websuche und Recherche, wenn du sie einschaltest (am Mac standardmäßig aus)
+- Rechner und Auswertungen, die zuverlässig rechnen statt zu raten
+- Artefakte: Emet baut kleine Seiten, Tabellen und Dokumente und zeigt sie direkt an
+
+**Projekte und Gedächtnis**
+- Projekte mit eigenem Projektchat, Threads, Unterlagen und Gedächtnis
+- Emet merkt sich Wichtiges über dich und deine Arbeit; du siehst es und kannst es ändern oder löschen
+- Lange Chats werden automatisch in einem neuen Thread mit Übergabe fortgesetzt
+
+**Sprache**
+- Spracheingabe und Vorlesen, auch als Sprachmodus zum Zuhören unterwegs
+- Auf dem iPhone als Widget
+
+**Mac-Extras**
+- Emet kann am Mac mit Werkzeugen arbeiten: Dateien lesen und schreiben, Befehle ausführen, den Bildschirm lesen und per nummerierten Kästchen klicken. Gefährliches fragt vorher nach, Dateiänderungen lassen sich rückgängig machen.
+- Skills (zum Beispiel von GitHub) und MCP-Plugins erweitern Emet
+- Bilder erzeugen mit lokalen Bildmodellen (FLUX, Qwen-Image, Stable Diffusion und weitere)
+- Programmieren: Emet baut kleine Programme, testet sie und bessert nach
+- Zwei Motoren: MLX (von Apple, besonders schnell auf dem Mac) und llama.cpp (sehr breite Modell-Unterstützung)
+
+## Welche Modelle laufen
+
+Emet kennt viele Modelle und zeigt dir nur die, die auf deinem Gerät laufen. Eigene Modelle (GGUF und MLX) kannst du von Hugging Face laden.
+
+| Gerät | Modellgrößen | Beispiele |
+|---|---|---|
+| iPhone / iPad | etwa 0,8 bis 4 Milliarden Parameter, je nach Gerät und Arbeitsspeicher | Qwen 3.5, Gemma 4, Apple Intelligence (wo vom Gerät angeboten) |
+| Android | je nach Chip und RAM; schwache Geräte nutzen automatisch einen Sparmodus mit 0,8B bis 2B | Qwen 3.5, Gemma |
+| Mac mit 16 GB | bis etwa 12 Milliarden Parameter | Gemma 4 12B, Qwen 3.5 9B und 4B |
+| Mac mit 32 GB | bis etwa 30 Milliarden Parameter | Qwen3.8 27B, Qwen3-Coder 30B |
+| Mac mit 64 bis 96 GB | bis etwa 120 Milliarden Parameter | Qwen3-Coder-Next 80B, gpt-oss 120B |
+| Mac mit 192 GB und mehr | 230 bis 1.000 Milliarden Parameter | MiniMax M2.1, GLM-4.7, Qwen3-Coder 480B, DeepSeek V3.1, Kimi K2.6 |
+
+Wichtig zur Ehrlichkeit: Getestet habe ich Emet ausführlich mit Modellen bis 12 Milliarden Parameter auf einem Mac mit 16 GB. Die Einträge ab 30 Milliarden sind für größere Macs vorbereitet (Speichergrenzen, Chat-Vorlagen, Werkzeug-Format), aber noch nicht auf solcher Hardware ausprobiert. Emet blendet Modelle aus und sperrt sie, wenn der Arbeitsspeicher nicht reicht.
+
+## Wie gut ist Emet?
+
+Die Qualität kommt vom gewählten Modell, Emet sorgt dafür, dass sie sauber ankommt. Messwerte auf einem Mac mit 16 GB:
+
+- Gemma 4 12B: etwa 19 bis 22 Wörter-Bausteine (Tokens) pro Sekunde, Qwen 3.5 9B (MLX): etwa 18 pro Sekunde, das ist flüssiger als schnelles Mitlesen.
+- Folgefragen im selben Chat beginnen meist nach 1 bis 5 Sekunden, weil Emet bereits Gelesenes nicht neu einliest.
+- In einem eigenen Test mit 36 Fragen (Wissen, Rechnen, Werkzeuge, Anweisungen befolgen) stieg die Trefferquote durch Verbesserungen an Emet von 29 auf 35 richtige Antworten.
+- Ein Projekt mit vielen Unterlagen belastet das Modell weniger: Emet liest nur die passenden Stellen ein, der Speicherbedarf für den Kontext sank in unseren Messungen von 34 % auf 20 %.
+
+Kleine Modelle am Handy sind deutlich schwächer als große Cloud-Dienste. Für Alltagsfragen, Texte, Übersetzungen, Zusammenfassungen und einfache Aufgaben reichen sie oft aus, für schwierige Aufgaben nimm am Mac ein größeres Modell. Antworten können falsch sein, bitte Wichtiges prüfen.
 
 ## Datenschutz
 
-Alle Modelle laufen lokal auf deinem Gerät.
+- Die Offline-Modelle verarbeiten alles auf deinem Gerät. Deine Gespräche bleiben bei dir.
+- Kein Konto, kein Tracking, keine Analyse-Dienste, keine Cloud-KI.
+- Chats, Projekte und Modelle kannst du jederzeit löschen.
 
-## Nutzung
+Ehrlich dazu: Das Internet nutzt Emet nur, wenn du es auslöst: beim Laden von Modellen (Hugging Face), bei der Websuche (die Suchbegriffe gehen an den Suchdienst, „Web“ lässt sich ausschalten), beim optionalen Verbinden mit deinem eigenen Mac und, auf Android, bei der Spracheingabe über den Android-Dienst. Mehr in der [Datenschutzerklärung](https://emet-ki.netlify.app/#datenschutz).
 
-Kostenlos nutzbar. Weitergabe oder Verkauf der App ist nicht erlaubt.
+## Nutzung und Lizenzen
+
+Kostenlos nutzbar. Weitergabe oder Verkauf der App ist nicht erlaubt. Die KI-Modelle (zum Beispiel von Qwen, Google Gemma, OpenAI, DeepSeek) stammen von Dritten, es gelten deren Lizenzen. Emet ist ein KI-Client und gibt keine Zusicherung zur Richtigkeit der Antworten.
+
+Support und Fehler melden: in der App über „Problem melden“.
