@@ -8,7 +8,7 @@ Emet lässt Sprachmodelle direkt auf deinem Mac, iPhone, iPad oder Android-Gerä
 
 1. Zip entpacken
 2. `Emet.app` in den Ordner „Programme“ ziehen
-3. Starten und ein Modell laden (Emet schlägt passende Modelle für deinen Mac vor)
+3. Starten und ein Modell laden (Emet schlägt ein passendes für deinen Mac vor und lädt es auf Knopfdruck). Eine kurze Einführung zeigt dir in sechs Schritten das Wichtigste.
 
 Die App ist signiert und von Apple notarisiert. Voraussetzung: Mac mit Apple-Silicon-Chip (M1 oder neuer). Empfohlen sind 16 GB Arbeitsspeicher.
 
@@ -30,9 +30,11 @@ Die Handy-Apps sind kostenlos nutzbar und haben zusätzlich Pro-Funktionen. Auf 
 - Artefakte: Emet baut kleine Seiten, Tabellen und Dokumente und zeigt sie direkt an
 
 **Projekte und Gedächtnis**
-- Projekte mit eigenem Projektchat, Threads, Unterlagen und Gedächtnis
+- Projekte mit eigenem Projektmanager, Fäden, Unterlagen und Gedächtnis; Projekte lassen sich anpinnen
+- Am Mac startet und verwaltet der Projektmanager Fäden (umbenennen, archivieren, löschen mit Rückfrage), hält Wichtiges zum Projekt fest und legt Erinnerungen und Routinen an
+- Am Mac laufen Fäden gleichzeitig: je geladenem Modell einer (zum Beispiel zwei Modelle, zwei Fäden)
 - Emet merkt sich Wichtiges über dich und deine Arbeit; du siehst es und kannst es ändern oder löschen
-- Lange Chats werden automatisch in einem neuen Thread mit Übergabe fortgesetzt
+- Lange Chats werden automatisch in einem neuen Faden mit Übergabe fortgesetzt
 
 **Sprache**
 - Spracheingabe und Vorlesen, auch als Sprachmodus zum Zuhören unterwegs
@@ -54,18 +56,20 @@ Emet kennt viele Modelle und zeigt dir nur die, die auf deinem Gerät laufen. Ei
 | iPhone / iPad | etwa 0,8 bis 4 Milliarden Parameter, je nach Gerät und Arbeitsspeicher | Qwen 3.5, Gemma 4, Apple Intelligence (wo vom Gerät angeboten) |
 | Android | je nach Chip und RAM; schwache Geräte nutzen automatisch einen Sparmodus mit 0,8B bis 2B | Qwen 3.5, Gemma |
 | Mac mit 16 GB | bis etwa 12 Milliarden Parameter | Gemma 4 12B, Qwen 3.5 9B und 4B |
-| Mac mit 32 GB | bis etwa 30 Milliarden Parameter | Qwen3.8 27B, Qwen3-Coder 30B |
+| Mac mit 32 bis 48 GB | bis etwa 30 Milliarden Parameter | Muse Glimmer 1.5 30B, Qwen3.8 27B, Qwen3-Coder 30B |
 | Mac mit 64 bis 96 GB | bis etwa 120 Milliarden Parameter | Qwen3-Coder-Next 80B, gpt-oss 120B |
 | Mac mit 192 GB und mehr | 230 bis 1.000 Milliarden Parameter | MiniMax M2.1, GLM-4.7, Qwen3-Coder 480B, DeepSeek V3.1, Kimi K2.6 |
 
-Wichtig zur Ehrlichkeit: Getestet habe ich Emet ausführlich mit Modellen bis 12 Milliarden Parameter auf einem Mac mit 16 GB. Die Einträge ab 30 Milliarden sind für größere Macs vorbereitet (Speichergrenzen, Chat-Vorlagen, Werkzeug-Format), aber noch nicht auf solcher Hardware ausprobiert. Emet blendet Modelle aus und sperrt sie, wenn der Arbeitsspeicher nicht reicht.
+Wichtig zur Ehrlichkeit: Emet wird auf einem Mac Studio (M5 Max, 36 GB) entwickelt und dort mit Modellen bis 30 Milliarden Parameter genutzt. Die Einträge ab 80 Milliarden sind für größere Macs vorbereitet (Speichergrenzen, Chat-Vorlagen, Werkzeug-Format), aber noch nicht auf solcher Hardware ausprobiert. Emet blendet Modelle aus und sperrt sie, wenn der Arbeitsspeicher nicht reicht.
 
 ## Wie gut ist Emet?
 
-Die Qualität kommt vom gewählten Modell, Emet sorgt dafür, dass sie sauber ankommt. Messwerte auf einem Mac mit 16 GB:
+Die Qualität kommt vom gewählten Modell, Emet sorgt dafür, dass sie sauber ankommt. Messwerte auf einem Mac Studio (M5 Max, 36 GB) mit Muse Glimmer 1.5 30B (MLX, 4 Bit):
 
-- Gemma 4 12B: etwa 19 bis 22 Wörter-Bausteine (Tokens) pro Sekunde, Qwen 3.5 9B (MLX): etwa 18 pro Sekunde, das ist flüssiger als schnelles Mitlesen.
-- Folgefragen im selben Chat beginnen meist nach 1 bis 5 Sekunden, weil Emet bereits Gelesenes nicht neu einliest.
+- Etwa 24 Wörter-Bausteine (Tokens) pro Sekunde bei freiem Text, das ist flüssiger als schnelles Mitlesen.
+- Mit „Vorausschreiben“ (ein kleines Hilfsmodell, lädt automatisch) etwa 46 bis 54 pro Sekunde bei Code und Folgefragen.
+- Laden in 4 bis 11 Sekunden, Speicherbedarf rund 19 bis 22 GB.
+- Folgefragen im selben Chat beginnen schnell, weil Emet bereits Gelesenes nicht neu einliest.
 - In einem eigenen Test mit 36 Fragen (Wissen, Rechnen, Werkzeuge, Anweisungen befolgen) stieg die Trefferquote durch Verbesserungen an Emet von 29 auf 35 richtige Antworten.
 - Ein Projekt mit vielen Unterlagen belastet das Modell weniger: Emet liest nur die passenden Stellen ein, der Speicherbedarf für den Kontext sank in unseren Messungen von 34 % auf 20 %.
 
