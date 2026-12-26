@@ -42,7 +42,9 @@ Die Handy-Apps sind kostenlos nutzbar und haben zusätzlich Pro-Funktionen. Auf 
 
 **Mac-Extras**
 - Emet kann am Mac mit Werkzeugen arbeiten: Dateien lesen und schreiben, Befehle ausführen, den Bildschirm lesen und per nummerierten Kästchen klicken. Gefährliches fragt vorher nach, Dateiänderungen lassen sich rückgängig machen.
-- Skills (zum Beispiel von GitHub) und MCP-Plugins erweitern Emet
+- Eingebauter Emet Browser: ein eigenes Fenster, in dem Emet Seiten öffnet, liest, klickt, Formulare ausfüllt und nach deiner Freigabe Dateien hochlädt. Vor Kaufen, Senden, Löschen und Abschicken (außer bei der Suche) fragt Emet nach, Passwörter, Kartendaten und Einmalcodes trägst du selbst ein. Der Schalter „Browser“ schaltet ihn ganz ab.
+- Mitgelieferte Skills, die du einzeln an- und ausschalten kannst: Emet-Skills (zum Beispiel Recherche, Dokumente, Tagesüberblick, Gedächtnis aufräumen), die neue Gruppe „Helfer“ (The-Ultimate-Skill, unslop, grilling, Blender, Design prüfen, Dokument-Review) sowie Superpowers, Unreal und Meshy (Meshy braucht ein eigenes Konto, Unreal den geöffneten Editor)
+- Weitere Skills (zum Beispiel von GitHub), selbst angelegte Skills und MCP-Plugins erweitern Emet
 - Bilder erzeugen mit lokalen Bildmodellen (FLUX, Qwen-Image, Stable Diffusion und weitere)
 - Programmieren: Emet baut kleine Programme, testet sie und bessert nach
 - Zwei Motoren: MLX (von Apple, besonders schnell auf dem Mac) und llama.cpp (sehr breite Modell-Unterstützung)
@@ -81,7 +83,10 @@ Kleine Modelle am Handy sind deutlich schwächer als große Cloud-Dienste. Für 
 - Kein Konto, kein Tracking, keine Analyse-Dienste, keine Cloud-KI.
 - Chats, Projekte und Modelle kannst du jederzeit löschen.
 
-Ehrlich dazu: Das Internet nutzt Emet nur, wenn du es auslöst: beim Laden von Modellen (Hugging Face), bei der Websuche (die Suchbegriffe gehen an den Suchdienst, „Web“ lässt sich ausschalten), beim optionalen Verbinden mit deinem eigenen Mac und, auf Android, bei der Spracheingabe über den Android-Dienst. Mehr in der [Datenschutzerklärung](https://emet-ki.netlify.app/#datenschutz).
+Ehrlich dazu: Das Internet nutzt Emet nur, wenn du es auslöst: beim Laden von Modellen (Hugging Face), bei der Websuche (die Suchbegriffe gehen an den Suchdienst, „Web“ lässt sich ausschalten), beim Surfen im Emet Browser am Mac, beim optionalen Verbinden mit deinem eigenen Mac und, auf Android, bei der Spracheingabe über den Android-Dienst. 
+Zum Emet Browser: Die besuchten Seiten sehen, was du oder Emet dort eingibt und hochlädt, wie bei jedem Browser. Die Namen der besuchten Seiten (Domains) werden beim DNS-Dienst Quad9 (9.9.9.9) nachgeschlagen, der Phishing- und Schadsoftware-Seiten sperrt. Quad9 sieht diese Domainnamen also. Ist Quad9 nicht erreichbar, wird der normale Namensdienst deines Netzes benutzt. Hat ein Chat den Browser benutzt, sind darin der Zugriff auf Dateien, Mails, Termine, Bildschirm, MCP-Plugins und andere Chats gesperrt, und mit dem Gedächtnis arbeiten nur Seiten, die du freigibst.
+
+Mehr in der [Datenschutzerklärung](https://emet-ki.netlify.app/#datenschutz).
 
 ## Nutzung und Lizenzen
 
