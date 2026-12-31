@@ -33,6 +33,27 @@ Große Sprachmodelle müssen nicht vollständig in den Arbeitsspeicher passen. B
 
 Die Tabelle zeigt Modellangebote und Voraussetzungen, keine garantierten Benchmarks. Nicht jede Variante wurde auf jeder RAM-Stufe praktisch getestet. Die größeren Modelle können erheblichen SSD-Speicher und längere Ladezeiten benötigen. Tatsächliche Geschwindigkeit, Kontextlänge und Qualität hängen von Chip, Quantisierung und Aufgabe ab. Splash ist in Emet ab M3 mit macOS 26.4 verfügbar; einzelne Modelle verlangen mehr RAM. MLX ist in Emet ab macOS 14 verfügbar.
 
+## Der Emet-Kern: tippen, sprechen und zeigen
+
+Der runde Punkt auf der Emet-Bühne ist der **Kern**. Er macht Emet zu einem interaktiven Assistenten, nicht nur zu einem Chatfenster.
+
+| Geste | Aktion |
+| --- | --- |
+| **Antippen** | Öffne die Eingabe und schreib deine Frage. Du kannst auch direkt lostippen. |
+| **Gedrückt halten** | Sprich mit Emet. Loslassen sendet die Aufnahme, Wegziehen verwirft sie. |
+| **Ziehen** | Zeige mit dem Kern auf einen Absatz, ein Bild, ein Blatt oder sogar auf Inhalte eines anderen Programms. Emet liest gezielt das, worauf du zeigst, und kann passende Schritte vorschlagen. |
+| **Bestätigen** | Bei einer angezeigten Aktionsvorschau führst du die angebotene Änderung durch Halten des Kerns aus; Escape verwirft sie. |
+
+Für Sprachgespräche gibt es den freihändigen Dialog: Emet hört zu, antwortet laut und lässt sich durch Berühren des Kerns sofort unterbrechen. Mit **⌥ Leertaste** öffnest du das Schnellfenster auch außerhalb des Hauptfensters. Für Mikrofon und Bildschirmzugriff sind gegebenenfalls deine macOS-Freigaben nötig.
+
+### So behältst du den Überblick
+
+- **Bühne und Zeitachse:** Führe Gespräche in Fäden und springe zu früheren Ständen. Zurückspulen zeigt den früheren Zustand; Änderungen lassen sich separat mit Vorschau rückgängig machen.
+- **Funken:** Starte eine Aufgabe im Hintergrund und frag währenddessen weiter. Ergebnisse erscheinen in der Seitenleiste; Aktionen, die deine Zustimmung brauchen, warten auf dich.
+- **Modellvergleich:** Wähle je Faden ein Modell, vergleiche zwei Modelle nebeneinander oder arbeite mit zwei geladenen Modellen parallel, wenn der Arbeitsspeicher reicht.
+- **Weiter damit:** Verwandle eine Antwort in ein Dokument, einen Termin, eine Erinnerung, einen Mail-Entwurf oder eine Routine; die Vorschau zeigt dir zuerst die geplante Aktion.
+- **Eigenes KI-Backend:** Nutze Emets optionalen lokalen API-Server auch mit kompatiblen Programmen und Code-Editoren. Der Server ist anfangs ausgeschaltet.
+
 ## Mehr als ein Modell-Player
 
 - **Chat und Programmierung:** Schreibe, plane, übersetze und analysiere. Erzeuge Code und prüfe ihn mit freigegebenen Entwicklungswerkzeugen.
@@ -75,14 +96,16 @@ Einige Funktionen brauchen eine Verbindung nach außen. So kannst du entscheiden
 
 Mehr dazu in der [Datenschutzerklärung](https://emet-ki.netlify.app/#datenschutz).
 
-## Nutzung und Lizenzen
-
-Emet ist kostenlos nutzbar. Die Weitergabe oder der Verkauf der App ist nicht erlaubt. Für die KI-Modelle gelten die Lizenzen der jeweiligen Anbieter. KI-Antworten können Fehler enthalten. Prüfe wichtige Angaben, Berechnungen und Code vor der Verwendung.
-
-Wenn etwas nicht funktioniert, erreichst du den Support in der App über **„Problem melden“**.
-
 ## Inferenzmotoren
 
 Die drei Inferenzmotoren stammen aus eigenständigen Projekten: [Splash](https://github.com/incoai/splash), [MLX](https://github.com/ml-explore/mlx) und [llama.cpp](https://github.com/ggml-org/llama.cpp). Emet verbindet sie mit einer einheitlichen Benutzeroberfläche.
 
 **[Jetzt Emet für Mac herunterladen](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg)** · [ZIP](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip) · [Alle Releases](https://github.com/7vhz87z8j5-source/emet-download/releases)
+
+## Nutzung und Lizenzen
+
+Emet ist kostenlos nutzbar. Für die KI-Modelle gelten die Lizenzen der jeweiligen Anbieter. KI-Antworten können Fehler enthalten. Prüfe wichtige Angaben, Berechnungen und Code vor der Verwendung.
+
+Wenn etwas nicht funktioniert, erreichst du den Support in der App über **„Problem melden“**.
+
+**Emet darf nicht verkauft oder weitergegeben werden. Die Weitergabe und der Verkauf der App sind ausdrücklich untersagt.**
