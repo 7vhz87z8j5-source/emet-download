@@ -61,9 +61,27 @@ Emet begleitet dich unterwegs mit kleineren lokalen Modellen, passend zur Hardwa
 
 [Für iPhone und iPad herunterladen](https://apps.apple.com/app/id6844931477) · [Für Android herunterladen](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
-## Deine KI. Deine Daten. Deine Wahl.
+## Deine Daten und deine Entscheidungen
 
-Beim lokalen Chat findet die Modellberechnung auf deinem Gerät statt. Nach dem Modell-Download kannst du auch offline arbeiten. Dafür brauchst du kein Emet-Konto und kein Abo. Funktionen wie Webrecherche, GitHub-Synchronisierung und Fernzugriff nutzen nur dann Verbindungen nach außen, wenn du sie einsetzt.
+Lokale Modelle verarbeiten deine Eingaben auf dem Gerät. Emet verwendet für den lokalen Chat keine Cloud-KI, kein Tracking und keine Analysedienste. Wenn du das Gedächtnis aktivierst, kannst du gespeicherte Erinnerungen ansehen, ändern oder löschen. Auch Chats, Projekte und Modelle lassen sich entfernen.
+
+Einige Funktionen brauchen eine Verbindung nach außen. So kannst du entscheiden, welche du nutzen möchtest.
+
+- **Downloads und Websuche.** Beim Laden von Modellen und Hilfsdateien kontaktiert Emet die jeweiligen Anbieter. Bei einer Websuche erhält der Suchdienst die Suchbegriffe. Für die reine Offline-Nutzung schalte „Web“ aus.
+- **Browser.** Besuchte Seiten sehen Eingaben und hochgeladene Dateien. Emet nutzt für die Namensauflösung Quad9, um bekannte schädliche Domains zu blockieren. Quad9 sieht die angefragten Domainnamen. Ist der Dienst nicht erreichbar, nutzt Emet den Namensdienst deines Netzes.
+- **Trennung im Browser-Chat.** Nach der Browsernutzung sind im selben Faden Zugriffe auf Dateien, E-Mails, Termine, Bildschirm, MCP-Plugins und andere Chats gesperrt. Nur von dir freigegebene Seiten können mit dem Gedächtnis arbeiten.
+- **GitHub.** Verbundene Repositories werden lokal synchronisiert. Beim Hochladen gelangen die bestätigten Inhalte ins gewählte Repository. Wer dort mitlesen kann, hängt von den Zugriffsrechten ab. Für ein rein lokales Gedächtnis lässt du „Gedächtnis im GitHub-Repo speichern“ ausgeschaltet.
+- **Weitere Dienste.** Bei der Verbindung mit deinem Mac gehen Anfragen an diesen Rechner. Externe Plugins und die Android-Spracheingabe können Daten an den jeweiligen Dienst übertragen.
+
+Mehr dazu in der [Datenschutzerklärung](https://emet-ki.netlify.app/#datenschutz).
+
+## Nutzung und Lizenzen
+
+Emet ist kostenlos nutzbar. Die Weitergabe oder der Verkauf der App ist nicht erlaubt. Für die KI-Modelle gelten die Lizenzen der jeweiligen Anbieter. KI-Antworten können Fehler enthalten. Prüfe wichtige Angaben, Berechnungen und Code vor der Verwendung.
+
+Wenn etwas nicht funktioniert, erreichst du den Support in der App über **„Problem melden“**.
+
+## Inferenzmotoren
 
 Die drei Inferenzmotoren stammen aus eigenständigen Projekten: [Splash](https://github.com/incoai/splash), [MLX](https://github.com/ml-explore/mlx) und [llama.cpp](https://github.com/ggml-org/llama.cpp). Emet verbindet sie mit einer einheitlichen Benutzeroberfläche.
 
