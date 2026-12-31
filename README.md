@@ -1,106 +1,70 @@
-# Emet – lokale KI für Mac, iPhone, iPad und Android
+# Emet – eine App. Drei KI-Motoren. Große Modelle lokal.
 
-**„Wo waren wir letzte Woche stehen geblieben?“** Öffne dein Projekt in Emet und frag nach. Emet kann die passenden Stellen in deinen Notizen finden, Entscheidungen aus früheren Gesprächen aufgreifen und daraus die nächsten Schritte zusammenstellen.
+**95 Milliarden Parameter auf einem Mac mit 36 GB Arbeitsspeicher.** Emet vereint Splash, MLX und llama.cpp in einer einzigen Mac-App. So kannst du leistungsstarke lokale KI-Modelle nutzen, ohne für jedes Modell oder Format einen anderen Client installieren zu müssen.
 
-Das Sprachmodell läuft auf deinem Gerät. Nach dem Download kannst du auch ohne Internet schreiben, programmieren und Dokumente auswerten. Für den lokalen Chat brauchst du weder ein Emet-Konto noch ein Abo.
+**[⬇ Emet für Mac herunterladen (DMG)](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg)** · [ZIP-Download](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip) · [iPhone & iPad](https://apps.apple.com/app/id6844931477) · [Android](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
-**[Emet für Mac laden (.dmg)](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg)** · [Alternative als ZIP](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip) · [App Store](https://apps.apple.com/app/id6844931477) · [Google Play](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
+Aktuell: **Emet Mac 1.0.102** · Apple Silicon · macOS 13 oder neuer · signiert und von Apple notarisiert.
 
-## Auf dem Mac loslegen
+## Drei Motoren statt drei verschiedener Apps
 
-1. Öffne `Emet-Mac.dmg` und ziehe Emet im Fenster nach rechts auf den Ordner „Programme“.
-2. Wirf das Volume „Emet“ im Finder aus und starte Emet aus „Programme“.
-3. Die kurze Einführung zeigt dir in sechs Schritten die wichtigsten Funktionen. Wähle aus, wofür du Emet nutzen möchtest. Emet schlägt ein Modell passend zu deinem Mac vor. Lade es herunter und stell deine erste Frage.
+| Motor | Was er besonders gut kann |
+| --- | --- |
+| **Splash** | Spezialisierte Beschleunigung für unterstützte Modelle. Lädt bei Bedarf einzelne Modellteile von der SSD nach und kombiniert passende Modelle mit einem schnelleren Vorschreibmodell. So werden auch Modelle möglich, deren Dateien größer als der verfügbare RAM sind. |
+| **MLX** | Für Apples Chiparchitektur optimiert. Effiziente lokale Inferenz mit kompatiblen MLX-Modellen und gemeinsamem Arbeitsspeicher. |
+| **llama.cpp** | Breite Unterstützung für GGUF-Modelle, unterschiedliche Modellarchitekturen und Quantisierungen sowie Metal- und CPU-Inferenz. |
 
-**Lieber eine ZIP?** Entpacke `Emet-Mac.zip`, ziehe `Emet.app` in den Ordner „Programme“ und starte die App von dort. Beide Downloads enthalten dieselbe App.
+Emet empfiehlt den passenden Motor für dein Modell, deinen Mac und deine Aufgabe. Du kannst ihn bei kompatiblen Modellen auch selbst wählen. **Deine Chats, Projekte, Dokumente, Werkzeuge und dein Wissen bleiben dabei in derselben App.** Statt dich auf ein Modellformat oder eine einzige Inferenztechnik festzulegen, hast du eine gemeinsame Oberfläche für drei etablierte Technologien.
 
-Du brauchst einen Mac mit Apple Silicon ab M1 und macOS 13 oder neuer. Wir empfehlen mindestens 16 GB Arbeitsspeicher. Die Mac-Fassung ist mit einer Developer-ID signiert und von Apple notarisiert.
+## 95B auf 36 GB RAM. Und das ist erst der Anfang.
 
-## Was in Emet Mac 1.0.101 neu ist
+Große Sprachmodelle müssen nicht vollständig in den Arbeitsspeicher passen. Bei passenden Mixture-of-Experts-Modellen (MoE) kann Splash nur die gerade benötigten Modellteile aus dem SSD-Speicher in den RAM holen. Du profitierst von großen Modellen auch auf kompakteren Macs, sofern Modell, Quantisierung und Hardware zusammenpassen.
 
-- **Eine Modellauswahl, die zu deinem Mac passt.** Unter „Modelle“ findest du kurze Beschreibungen. Emet berücksichtigt Chip, Arbeitsspeicher und deinen Einsatzzweck. Fürs Programmieren zählen auch die Ergebnisse aus sieben praktischen Codeaufgaben.
-- **Splash, MLX und llama.cpp.** Lass Emet automatisch wählen oder lege den Motor selbst fest. Splash kann bei passenden Modellen Teile von der SSD nachladen. So lassen sich auch größere Modelle ausprobieren. Emet erkennt mehrteilige Downloads und prüft vorab den freien Speicherplatz.
-- **Chat links, Browser rechts.** Vergleiche zwei Produkte oder prüfe die Quellen einer Recherche, während du im selben Fenster mit Emet weiterschreibst.
-- **Eigene Notizen aus GitHub.** Verbinde unter „Einstellungen → GitHub-Repo“ ein oder mehrere Repositories und wähle das aktive aus. Emet durchsucht die lokale Kopie deiner Notizen, etwa aus Obsidian. Du kannst Änderungen als Entwurf prüfen und per Pull Request übernehmen. Vor dem Hochladen und Zusammenführen fragt Emet nach.
-- **Ein Gedächtnis, das du mitnehmen kannst.** Auf Wunsch legt Emet Merksätze als Markdown-Dateien in deinem GitHub-Repository ab. Diese Option ist anfangs ausgeschaltet. Du entscheidest, welche Änderungen hochgeladen werden.
-- **Kürzere Wege im Chat.** Der Verlauf ist direkt im Hauptfenster erreichbar. Jeder Gesprächsfaden hat ein eigenes Menü. Neue Nachrichten erscheinen sofort, auch wenn der Verlauf schon lang ist.
+**Mistral 5 Nano 95B:** Auf einem Mac Studio mit M5 Max, 36 GB RAM und Splash erreichte das 2-Bit-Modell in unseren Texttests 112–158 ausgegebene Tokens pro Sekunde. Im integrierten Emet-Test waren es rund 115 Tokens/s auf Deutsch und 155 Tokens/s bei Code. Die Modellvariante wurde ohne Bildverarbeitung getestet.
 
-## Drei Aufgaben zum Ausprobieren
+| Arbeitsspeicher | Beispiele aus Emets Modellangebot |
+| --- | --- |
+| 16 GB | Qwen- und Gemma-Modelle in kleineren Größen |
+| 32 GB | Qwen4 35B-A3B, Muse Glimmer 1.5 30B, Qwen3.8 27B |
+| 36 GB | Mistral 5 Nano 95B (2-Bit), NVIDIA Nemotron-Labs Cascade-3 30B, weitere Splash-Varianten bis 122B/125B |
+| 64–96 GB | Qwen3-Coder-Next 80B oder gpt-oss 120B (je nach RAM und Variante) |
+| 192–384 GB | MiniMax M2.1 230B, GLM-4.7 355B, Qwen3-Coder 480B (je nach RAM und Variante) |
+| 512 GB | Auch Modellvarianten wie DeepSeek V3.1 671B oder Kimi K2.6 mit 1 Billion Parametern sind im Katalog aufgeführt. |
 
-### Aus Unterlagen einen Plan machen
+Die Tabelle zeigt Modellangebote und Voraussetzungen, keine garantierten Benchmarks. Nicht jede Variante wurde auf jeder RAM-Stufe praktisch getestet. Die größeren Modelle können erheblichen SSD-Speicher und längere Ladezeiten benötigen. Tatsächliche Geschwindigkeit, Kontextlänge und Qualität hängen von Chip, Quantisierung und Aufgabe ab. Splash ist in Emet ab M3 mit macOS 26.4 verfügbar; einzelne Modelle verlangen mehr RAM. MLX ist in Emet ab macOS 14 verfügbar.
 
-> „Vergleiche das Angebot mit der Excel-Tabelle. Welche Kosten fehlen? Schreib mir drei Rückfragen für den nächsten Termin.“
+## Mehr als ein Modell-Player
 
-Emet liest PDFs, Word-Dokumente, Tabellen und Textdateien. Ein bildfähiges Modell kann auch Fotos und Screenshots einbeziehen. Für Berechnungen steht ein Rechner bereit. Tabellen, Dokumente und kleine Webseiten kannst du direkt als Vorschau ansehen.
+- **Chat und Programmierung:** Schreibe, plane, übersetze und analysiere. Erzeuge Code und prüfe ihn mit freigegebenen Entwicklungswerkzeugen.
+- **Dein Wissen:** Verbinde ein GitHub-Repository, etwa dein Obsidian-Vault. Emet durchsucht die lokale Kopie und kann passende Quellen anzeigen. Änderungen prüfst du als Entwurf bzw. Pull Request.
+- **Projekte statt isolierter Chats:** Organisiere Gesprächsfäden, Unterlagen, Anweisungen und Entscheidungen. Nutze optional ein eigenes Gedächtnis und lasse bei langen Gesprächen eine Übergabe erstellen.
+- **Dokumente und Bilder:** Arbeite mit PDFs, Word-Dateien, Tabellen, Texten und Screenshots. Erstelle Dokumente, Tabellen, kleine Webseiten und mit geeigneten lokalen Bildmodellen auch Bilder.
+- **Browser und Mac-Werkzeuge:** Recherchiere neben dem Chat, arbeite mit Dateien und nutze freigegebene Mac-Funktionen. Vor sensiblen Aktionen und Veröffentlichungen fragt Emet nach.
+- **Sprache, Routinen und Erweiterungen:** Diktiere, lass dir Antworten vorlesen, richte wiederkehrende Aufgaben ein und ergänze Skills oder MCP-Werkzeuge.
 
-### An einem Projekt weiterarbeiten
+## Neu in Emet Mac 1.0.102
 
-> „Fasse unsere letzte Entscheidung zusammen. Welche Punkte sind noch offen? Erinnere mich am Freitag an die Abgabe.“
+- Projektstand-Abfragen finden gezielter aktuelle, datierte Einträge in verbundenen GitHub-Notizen. Eine begrenzte Suche hilft, statt immer weiter zu suchen eine Antwort zu liefern.
+- Die Lesefreigabe für ein ausgewähltes Repository kann für den aktuellen Gesprächsfaden bestehen bleiben und ist widerrufbar. Schreib- und Upload-Freigaben bleiben getrennt.
+- Unterstützung für **NVIDIA Nemotron-Labs Cascade-3 30B-A3B** im GGUF-Format via llama.cpp. Kurze CPU-Tests erfolgreich; Metal-Leistung noch nicht vermessen.
 
-Ein Projekt bündelt Gesprächsfäden, Unterlagen, Anweisungen und Gedächtnis. Der Projektmanager kann Fäden anlegen, umbenennen und archivieren. Wichtige Projekte pinnst du an. Bei langen Gesprächen kann Emet mit einer Übergabe in einem neuen Faden weitermachen.
+## In wenigen Schritten starten
 
-Du kannst mehrere Fäden parallel bearbeiten, wenn mehrere Modelle geladen sind. Pro Modell läuft ein Faden gleichzeitig. Für wiederkehrende Aufgaben legst du Routinen an. Sie können auch bei geschlossenem Fenster laufen, solange Emet in der Menüleiste aktiv bleibt.
+1. Lade die [DMG](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg) oder optional die [ZIP](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip).
+2. Öffne die DMG und ziehe Emet in „Programme“. Bei der ZIP: entpacken und Emet.app dorthin ziehen.
+3. Starte Emet und wähle in der Einführung ein Modell aus. Emet berücksichtigt die Ausstattung deines Macs und lädt die benötigten Dateien.
+4. Stell deine erste Frage. Den Motor kannst du bei kompatiblen Modellen automatisch wählen lassen oder selbst einstellen.
 
-### Einen Fehler finden und gleich prüfen
+## Auch auf iPhone, iPad und Android
 
-> „Warum fehlt nach dem CSV-Import die letzte leere Spalte? Korrigiere den Parser und schreib einen Test, der genau diesen Fehler abfängt.“
+Emet begleitet dich unterwegs mit kleineren lokalen Modellen, passend zur Hardware des Mobilgeräts. Für anspruchsvolle Aufgaben kannst du die mobile App mit deinem eigenen Mac verbinden und das dort geladene Modell nutzen. Splash selbst läuft in Emet auf dem Mac.
 
-Mit den freigegebenen Werkzeugen kann Emet am Mac Projektdateien lesen, Änderungen vorschlagen, Code bearbeiten und Tests ausführen. Du kannst Dateiänderungen rückgängig machen. Unter „Vertrauen“ stellst du ein, wann Emet nachfragt.
+[Für iPhone und iPad herunterladen](https://apps.apple.com/app/id6844931477) · [Für Android herunterladen](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
-## Weitere Möglichkeiten
+## Deine KI. Deine Daten. Deine Wahl.
 
-- **Antworten und Sprache.** Wähle „Schnell“ für kurze Rückfragen oder „Gründlich“ für Aufgaben mit mehreren Schritten. Passende Modelle nutzen ein kleines Hilfsmodell zum Vorausschreiben. Emet stellt Formeln, Tabellen und Code dar. In den Experteneinstellungen kannst du die Temperatur automatisch nach den Empfehlungen des Modellanbieters setzen lassen. Du kannst diktieren, Antworten vorlesen lassen und den Sprachmodus nutzen.
-- **Recherche und Browser.** Emet kann Quellen suchen, Seiten lesen, Formulare ausfüllen und Dateien nach deiner Freigabe hochladen. Vor Käufen, dem Senden, Löschen oder Abschicken fragt Emet nach. Ausgenommen sind Suchanfragen. Passwörter, Kartendaten und Einmalcodes gibst du selbst ein. Den Browser kannst du abschalten.
-- **Mac bedienen.** Zeige Emet einen Bildschirmausschnitt oder ein Fenster. Mit deiner Freigabe kann Emet klicken und tippen, im Finder arbeiten, Termine anlegen und Kurzbefehle ausführen. E-Mails legt Emet als Entwurf an.
-- **Bilder gestalten.** Mit lokalen Bildmodellen wie FLUX, Qwen-Image oder Stable Diffusion erzeugst du Bilder auf deinem Mac.
-- **Skills und Erweiterungen.** Mit `/skills` siehst du die verfügbaren Anleitungen, etwa für Recherche, Tagesüberblick, Dokumentprüfung, Design und Blender. Auch Superpowers, Unreal und Meshy sind dabei. Aktiviere Skills einzeln, schreibe eigene Skills oder ergänze MCP-Plugins. Für Meshy brauchst du ein eigenes Konto, für Unreal den geöffneten Editor.
+Beim lokalen Chat findet die Modellberechnung auf deinem Gerät statt. Nach dem Modell-Download kannst du auch offline arbeiten. Dafür brauchst du kein Emet-Konto und kein Abo. Funktionen wie Webrecherche, GitHub-Synchronisierung und Fernzugriff nutzen nur dann Verbindungen nach außen, wenn du sie einsetzt.
 
-## Welches Modell passt zu meinem Gerät?
+Die drei Inferenzmotoren stammen aus eigenständigen Projekten: [Splash](https://github.com/incoai/splash), [MLX](https://github.com/ml-explore/mlx) und [llama.cpp](https://github.com/ggml-org/llama.cpp). Emet verbindet sie mit einer einheitlichen Benutzeroberfläche.
 
-Für den Einstieg reicht die automatische Auswahl. Wenn du selbst vergleichen möchtest, findest du unter „Modelle“ auch GGUF- und MLX-Modelle von Hugging Face. Auf unterstützten Geräten steht zusätzlich das integrierte Apple-Modell bereit.
-
-| Gerät | Gute Ausgangspunkte |
-|---|---|
-| iPhone und iPad | Kleine Qwen- oder Gemma-Modelle, je nach Gerät auch Apple Intelligence |
-| Android | Qwen oder Gemma, auf schwächeren Geräten im Sparmodus |
-| Mac mit 16 GB | Gemma 4 12B oder Qwen3.5 9B und 4B |
-| Mac mit 32 GB | Muse Glimmer 1.5 30B oder Qwen3.8 27B |
-| Mac mit 36 GB | Qwen4 35B für den Alltag und Code, Glimmer als Alternative |
-| Mac mit 48 bis 64 GB | Qwen4 35B oder Mistral 5 Nano 95B für Logik und Planung |
-| Mac mit 96 GB und mehr | Zusätzlich Qwen3.8 Flash Next oder gpt-oss 120B |
-| Mac mit 192 GB und mehr | Je nach Speicher auch MiniMax M2.1, GLM-4.7 und Qwen3-Coder 480B |
-| Mac mit 512 GB und mehr | Auch große Varianten von DeepSeek V3.1 und Kimi K2.6 |
-
-Splash setzt mindestens einen M3, macOS 26.4 und 32 GB Arbeitsspeicher voraus. Einzelne Modelle brauchen mehr. MLX ist ab macOS 14 verfügbar. Auf älteren unterstützten Systemen nutzt Emet llama.cpp. Wie gut ein Modell läuft, hängt auch von seiner Komprimierung, der Gesprächslänge und anderen geöffneten Apps ab. Das Nachladen von der SSD kann Zeit kosten.
-
-### Wie sich die Modelle im Alltag unterscheiden
-
-Im eigenen Vergleich auf einem Mac Studio mit M5 Max und 36 GB beantwortete **Qwen4 35B** die 110 Anfragen in rund 30 Sekunden. **Muse Glimmer** erzielte über beide Modi die meisten Punkte. **Mistral 5 Nano** löste mit kurzem Nachdenken 70 von 72 Prüfungen.
-
-Beim Programmieren haben wir den erzeugten JavaScript-Code mit konkreten Eingaben geprüft. Über sieben Aufgaben und beide Modi bestand Glimmer 92 von 96 Fällen, Qwen4 bestand 88. Für die drei neuen Aufgaben brauchte Qwen4 insgesamt rund vier Sekunden und bestand alle 48 Fälle.
-
-Die Zeiten gelten für kurze Textanfragen mit bereits geladenem Modell. Pro Modus gab es einen Durchgang. Die anderen RAM-Stufen sind Schätzungen. Bei eigenen Aufgaben kann die Reihenfolge anders ausfallen.
-
-## Unterwegs
-
-Die Apps für iPhone, iPad und Android sind kostenlos nutzbar und bieten zusätzliche Pro-Funktionen. Für kurze Fragen, Übersetzungen und Zusammenfassungen reicht oft ein kleines Modell auf dem Gerät. Wenn du mehr Leistung brauchst, verbindest du die App mit deinem eigenen Mac. Dann beantwortet das dort geladene Modell deine Frage. Auf dem iPhone gibt es auch ein Widget.
-
-## Deine Daten und deine Entscheidungen
-
-Lokale Modelle verarbeiten deine Eingaben auf dem Gerät. Emet verwendet für den lokalen Chat keine Cloud-KI, kein Tracking und keine Analysedienste. Wenn du das Gedächtnis aktivierst, kannst du gespeicherte Erinnerungen ansehen, ändern oder löschen. Auch Chats, Projekte und Modelle lassen sich entfernen.
-
-Einige Funktionen brauchen eine Verbindung nach außen. So kannst du entscheiden, welche du nutzen möchtest.
-
-- **Downloads und Websuche.** Beim Laden von Modellen und Hilfsdateien kontaktiert Emet die jeweiligen Anbieter. Bei einer Websuche erhält der Suchdienst die Suchbegriffe. Für die reine Offline-Nutzung schalte „Web“ aus.
-- **Browser.** Besuchte Seiten sehen Eingaben und hochgeladene Dateien. Emet nutzt für die Namensauflösung Quad9, um bekannte schädliche Domains zu blockieren. Quad9 sieht die angefragten Domainnamen. Ist der Dienst nicht erreichbar, nutzt Emet den Namensdienst deines Netzes.
-- **Trennung im Browser-Chat.** Nach der Browsernutzung sind im selben Faden Zugriffe auf Dateien, E-Mails, Termine, Bildschirm, MCP-Plugins und andere Chats gesperrt. Nur von dir freigegebene Seiten können mit dem Gedächtnis arbeiten.
-- **GitHub.** Verbundene Repositories werden lokal synchronisiert. Beim Hochladen gelangen die bestätigten Inhalte ins gewählte Repository. Wer dort mitlesen kann, hängt von den Zugriffsrechten ab. Für ein rein lokales Gedächtnis lässt du „Gedächtnis im GitHub-Repo speichern“ ausgeschaltet.
-- **Weitere Dienste.** Bei der Verbindung mit deinem Mac gehen Anfragen an diesen Rechner. Externe Plugins und die Android-Spracheingabe können Daten an den jeweiligen Dienst übertragen.
-
-Mehr dazu in der [Datenschutzerklärung](https://emet-ki.netlify.app/#datenschutz).
-
-## Nutzung und Lizenzen
-
-Emet ist kostenlos nutzbar. Die Weitergabe oder der Verkauf der App ist nicht erlaubt. Für die KI-Modelle gelten die Lizenzen der jeweiligen Anbieter. KI-Antworten können Fehler enthalten. Prüfe wichtige Angaben, Berechnungen und Code vor der Verwendung.
-
-Wenn etwas nicht funktioniert, erreichst du den Support in der App über **„Problem melden“**.
+**[Jetzt Emet für Mac herunterladen](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg)** · [ZIP](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip) · [Alle Releases](https://github.com/7vhz87z8j5-source/emet-download/releases)
