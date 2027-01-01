@@ -4,7 +4,9 @@
 
 **[⬇ Emet für Mac herunterladen (DMG)](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg)** · [ZIP-Download](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip) · [iPhone & iPad](https://apps.apple.com/app/id6844931477) · [Android](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
-Aktuell: **Emet Mac 1.0.102** · Apple Silicon · macOS 13 oder neuer · signiert und von Apple notarisiert.
+Aktuell: **Emet Mac 1.0.111** · Apple Silicon · macOS 13 oder neuer · signiert und von Apple notarisiert.
+
+[DMG 1.0.111](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.111/Emet-Mac.dmg) · [ZIP 1.0.111](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.111/Emet-Mac.zip) · [SHA-256](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.111/SHA256SUMS.txt)
 
 ## Drei Motoren statt drei verschiedener Apps
 
@@ -63,11 +65,26 @@ Für Sprachgespräche gibt es den freihändigen Dialog: Emet hört zu, antwortet
 - **Browser und Mac-Werkzeuge:** Recherchiere neben dem Chat, arbeite mit Dateien und nutze freigegebene Mac-Funktionen. Vor sensiblen Aktionen und Veröffentlichungen fragt Emet nach.
 - **Sprache, Routinen und Erweiterungen:** Diktiere, lass dir Antworten vorlesen, richte wiederkehrende Aufgaben ein und ergänze Skills oder MCP-Werkzeuge.
 
-## Neu in Emet Mac 1.0.102
+## Neu in Emet Mac 1.0.111
 
-- Projektstand-Abfragen finden gezielter aktuelle, datierte Einträge in verbundenen GitHub-Notizen. Eine begrenzte Suche hilft, statt immer weiter zu suchen eine Antwort zu liefern.
-- Die Lesefreigabe für ein ausgewähltes Repository kann für den aktuellen Gesprächsfaden bestehen bleiben und ist widerrufbar. Schreib- und Upload-Freigaben bleiben getrennt.
-- Unterstützung für **NVIDIA Nemotron-Labs Cascade-3 30B-A3B** im GGUF-Format via llama.cpp. Kurze CPU-Tests erfolgreich; Metal-Leistung noch nicht vermessen.
+### Längere Projekte fortsetzen
+
+- Mit „Mach Punkt 2“ kannst du direkt auf eine nummerierte Liste Bezug nehmen. Emet liest gezielt Codezeilen und zeigt lange Befehle und Änderungen in einer scrollbaren Vorschau.
+- Du kannst einen Auftrag stoppen und wieder aufnehmen. Ein Doppelklick startet ihn nur einmal.
+- Ab geschätzten **80 % des Kontextfensters** sichert Emet den laufenden Projektfaden nach dem aktuellen Schritt und arbeitet in einem neuen Faden weiter. Bei einem Kontextfehler oder einer fehlgeschlagenen Zusammenfassung kann der Nachfolger den lokal gesicherten Verlauf abschnittsweise nachlesen. Normale Chats behalten ihren Grenzwert.
+- Du kannst einen Projektordner zum Lesen auswählen. Terminal- und GitHub-Freigaben lassen sich widerrufen. Emet trennt Lesen und Schreiben, fragt bei einzelnen Vault-Änderungen nach und sucht gezielt nach dem aktuellen Projektstand.
+
+### Kontext passend zum Modell wählen
+
+Emet bietet automatisch und manuell bis zu **16.777.216 Tokens** für das gesamte Kontextfenster an. Wie viel davon nutzbar ist, hängt vom Modell und vom verfügbaren Speicher ab. MLX und llama.cpp berücksichtigen Modellgröße, Quantisierung, KV-Cache, Hilfsmodelle, Reserven und weitere geladene Modelle. Splash kann bei Bedarf bis zu 12 GiB temporären SSD-Cache nutzen.
+
+Emet berechnet den Speicherbedarf von Gemma 4 und Cascade-3 genauer und erkennt Fehler beim Aufwärmen von llama.cpp. Der lokale Server akzeptiert für Chat Completions, Completions und Messages Textanfragen bis 200 MB. Das Modelllimit gilt weiterhin.
+
+### Was wir gemessen haben
+
+- **Auf einem Mac Studio mit M5 Max und 36 GB RAM** startete Qwen4 35B-A3B über Splash automatisch mit 262.144 Tokens. In einem separaten Lauf verarbeitete Qwen4 eine Eingabe mit 373.768 Tokens und gab eine Zahl vom Textanfang korrekt wieder.
+- **NVIDIA Nemotron-Labs Cascade-3 30B-A3B** lief als GGUF Q4_K_M mit llama.cpp und Metal. Bei einem Fenster von 524.288 Tokens beantwortete es eine Eingabe mit 4.057 Tokens korrekt. Bei 1.048.576 Tokens reichte der Speicher schon beim Aufwärmen nicht aus.
+- **Simuliert** haben wir Modellstarts bis 16.777.216 Tokens für Splash, MLX und llama.cpp. Eine echte Inferenz mit dieser Länge steht aus. Die Kontextwerte für Qwen3.5 9B und Gemma 4 12B sind Hochrechnungen.
 
 ## In wenigen Schritten starten
 
