@@ -8,6 +8,28 @@
 
 [DMG 1.0.112](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/Emet-Mac.dmg) · [ZIP 1.0.112](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/Emet-Mac.zip) · [SHA-256](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/SHA256SUMS.txt)
 
+[Installation und Update](#installation-und-update) · [Neu in 1.0.112](#neu-in-emet-mac-10112) · [Projektbeispiel](#ein-projekt-ausprobieren) · [Datenschutz](#deine-daten-und-deine-entscheidungen)
+
+## Installation und Update
+
+1. Lade die DMG oder ZIP herunter. Für die Mac-App brauchst du einen Mac mit Apple Silicon und mindestens macOS 13. Einzelne KI-Motoren haben höhere Anforderungen.
+2. **Beim Update** lasse laufende Aufträge fertig werden oder halte sie an. Beende Emet mit ⌘Q. Sichere wichtige Arbeit vor dem Austausch.
+3. Öffne die DMG oder entpacke die ZIP. Ziehe Emet in „Programme“. Bei einem Update ersetze dort die bisherige App. Deine Modelldateien und Chats liegen separat.
+4. Öffne Emet aus „Programme“. Bei der ersten Einrichtung hilft dir die App, ein passendes Modell zu wählen und herunterzuladen. Dafür brauchst du Internet und ausreichend freien Speicher.
+
+<details>
+<summary>Download mit SHA-256 prüfen</summary>
+
+Speichere die [Prüfsummen für 1.0.112](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/SHA256SUMS.txt) und das gewünschte Paket im selben Ordner. Öffne dort ein Terminal. Führe für die DMG folgenden Befehl aus.
+
+```sh
+shasum -a 256 Emet-Mac.dmg
+```
+
+Für die ZIP verwende `shasum -a 256 Emet-Mac.zip`. Vergleiche die vollständige Ausgabe vor dem Dateinamen mit der passenden Zeile in der Prüfsummendatei. Bei einer Abweichung öffne das Paket nicht und lade es erneut aus dem [Release](https://github.com/7vhz87z8j5-source/emet-download/releases/tag/v1.0.112).
+
+</details>
+
 ## Drei Motoren statt drei verschiedener Apps
 
 | Motor | Was er besonders gut kann |
@@ -18,7 +40,7 @@
 
 Emet empfiehlt den passenden Motor für dein Modell, deinen Mac und deine Aufgabe. Du kannst ihn bei kompatiblen Modellen auch selbst wählen. **Deine Chats, Projekte, Dokumente, Werkzeuge und dein Wissen bleiben dabei in derselben App.** Statt dich auf ein Modellformat oder eine einzige Inferenztechnik festzulegen, hast du eine gemeinsame Oberfläche für drei etablierte Technologien.
 
-## 95B auf 36 GB RAM. Und das ist erst der Anfang.
+## Große Modelle auf einem Mac mit 36 GB RAM
 
 Große Sprachmodelle müssen nicht vollständig in den Arbeitsspeicher passen. Bei passenden Mixture-of-Experts-Modellen (MoE) kann Splash nur die gerade benötigten Modellteile aus dem SSD-Speicher in den RAM holen. Du profitierst von großen Modellen auch auf kompakteren Macs, sofern Modell, Quantisierung und Hardware zusammenpassen.
 
@@ -79,6 +101,21 @@ Für Sprachgespräche gibt es den freihändigen Dialog: Emet hört zu, antwortet
 - Mit „Für das Projekt merken“ gilt die Dateifreigabe auch für neue Unterordner im bestätigten Arbeitsordner. Lokale Terminalprüfungen haben eine eigene Projektfreigabe. Die Rechte kannst du unter „Vertrauen“ widerrufen oder „Immer fragen“ wählen.
 - Repository-Lesen und Schreiben bleiben getrennt. Jede Änderung im Repository braucht eine eigene Bestätigung. Neue Bereiche, sensible Befehle, Uploads und Veröffentlichungen brauchen eine gesonderte Zustimmung.
 
+### Ein Projekt ausprobieren
+
+Öffne den Projektmanager in einem neuen Projekt und sende diese drei Schritte als **eine Nachricht**. Verwende einen leeren Testordner und aktiviere die Dateiwerkzeuge.
+
+```text
+Bearbeite nacheinander diese drei Aufgaben. Nutze je Aufgabe einen Faden.
+1. Schreibe drei Vorschläge für einen Ausflug in Dateien/Ausflug/Ideen.txt.
+2. Lies Dateien/Ausflug/Ideen.txt und schreibe für die erste Idee eine Packliste in Dateien/Ausflug/Plan/Packliste.txt.
+3. Lies beide Dateien und schreibe eine kurze Zusammenfassung in Dateien/Ausflug/Ueberblick.txt.
+```
+
+Wähle beim ersten Schreibzugriff **„Für das Projekt merken“**, wenn du den angezeigten Arbeitsbereich dauerhaft freigeben willst. Bei einer längeren Vorschau kannst du die dauerhafte Freigabe über das Kontrollkästchen auswählen. **„Einmal erlauben“** gilt nur für die aktuelle Aktion. Prüfe anschließend die drei Dateien.
+
+Emet arbeitet die Liste selbstständig ab, solange die App läuft und das Modell verfügbar ist. Bei einer offenen Entscheidung, einem Fehler oder einer Pause prüfe den letzten Faden und das zuletzt gespeicherte Ergebnis. Mit „Mach weiter, wo der letzte Faden aufgehört hat“ kannst du die Arbeit wieder aufnehmen. Prüfe wichtige Ergebnisse selbst, besonders vor weiteren Änderungen. Ein erfolgreiches Werkzeugergebnis garantiert keine fachliche Richtigkeit.
+
 ### Kontext passend zum Modell wählen
 
 Emet bietet automatisch und manuell bis zu **16.777.216 Tokens** für das gesamte Kontextfenster an. Wie viel davon nutzbar ist, hängt vom Modell und vom verfügbaren Speicher ab. MLX und llama.cpp berücksichtigen Modellgröße, Quantisierung, KV-Cache, Hilfsmodelle, Reserven und weitere geladene Modelle. Splash kann bei Bedarf bis zu 12 GiB temporären SSD-Cache nutzen.
@@ -90,13 +127,6 @@ Emet berechnet den Speicherbedarf von Gemma 4 und Cascade-3 genauer und erkennt 
 - **Auf einem Mac Studio mit M5 Max und 36 GB RAM** startete Qwen4 35B-A3B über Splash automatisch mit 262.144 Tokens. In einem separaten Lauf verarbeitete Qwen4 eine Eingabe mit 373.768 Tokens und gab eine Zahl vom Textanfang korrekt wieder.
 - **NVIDIA Nemotron-Labs Cascade-3 30B-A3B** lief als GGUF Q4_K_M mit llama.cpp und Metal. Bei einem Fenster von 524.288 Tokens beantwortete es eine Eingabe mit 4.057 Tokens korrekt. Bei 1.048.576 Tokens reichte der Speicher schon beim Aufwärmen nicht aus.
 - **Simuliert** haben wir Modellstarts bis 16.777.216 Tokens für Splash, MLX und llama.cpp. Eine echte Inferenz mit dieser Länge steht aus. Die Kontextwerte für Qwen3.5 9B und Gemma 4 12B sind Hochrechnungen.
-
-## In wenigen Schritten starten
-
-1. Lade die [DMG](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg) oder optional die [ZIP](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip).
-2. Öffne die DMG und ziehe Emet in „Programme“. Bei der ZIP: entpacken und Emet.app dorthin ziehen.
-3. Starte Emet und wähle in der Einführung ein Modell aus. Emet berücksichtigt die Ausstattung deines Macs und lädt die benötigten Dateien.
-4. Stell deine erste Frage. Den Motor kannst du bei kompatiblen Modellen automatisch wählen lassen oder selbst einstellen.
 
 ## Auch auf iPhone, iPad und Android
 
