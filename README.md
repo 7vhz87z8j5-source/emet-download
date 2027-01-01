@@ -4,9 +4,9 @@
 
 **[⬇ Emet für Mac herunterladen (DMG)](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.dmg)** · [ZIP-Download](https://github.com/7vhz87z8j5-source/emet-download/releases/latest/download/Emet-Mac.zip) · [iPhone & iPad](https://apps.apple.com/app/id6844931477) · [Android](https://play.google.com/store/apps/details?id=de.leventbiricik.emet)
 
-Aktuell: **Emet Mac 1.0.111** · Apple Silicon · macOS 13 oder neuer · signiert und von Apple notarisiert.
+**Emet Mac 1.0.112** · Apple Silicon · macOS 13 oder neuer · signiert und von Apple notarisiert.
 
-[DMG 1.0.111](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.111/Emet-Mac.dmg) · [ZIP 1.0.111](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.111/Emet-Mac.zip) · [SHA-256](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.111/SHA256SUMS.txt)
+[DMG 1.0.112](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/Emet-Mac.dmg) · [ZIP 1.0.112](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/Emet-Mac.zip) · [SHA-256](https://github.com/7vhz87z8j5-source/emet-download/releases/download/v1.0.112/SHA256SUMS.txt)
 
 ## Drei Motoren statt drei verschiedener Apps
 
@@ -52,7 +52,7 @@ Für Sprachgespräche gibt es den freihändigen Dialog: Emet hört zu, antwortet
 
 - **Bühne und Zeitachse:** Führe Gespräche in Fäden und springe zu früheren Ständen. Zurückspulen zeigt den früheren Zustand; Änderungen lassen sich separat mit Vorschau rückgängig machen.
 - **Funken:** Starte eine Aufgabe im Hintergrund und frag währenddessen weiter. Ergebnisse erscheinen in der Seitenleiste; Aktionen, die deine Zustimmung brauchen, warten auf dich.
-- **Modellvergleich:** Wähle je Faden ein Modell, vergleiche zwei Modelle nebeneinander oder arbeite mit zwei geladenen Modellen parallel, wenn der Arbeitsspeicher reicht.
+- **Modellvergleich:** Wähle je Faden ein Modell, vergleiche zwei Modelle nebeneinander oder lade bei ausreichendem Arbeitsspeicher zwei Modelle. Der Projektmanager führt Aufträge nacheinander aus.
 - **Weiter damit:** Verwandle eine Antwort in ein Dokument, einen Termin, eine Erinnerung, einen Mail-Entwurf oder eine Routine; die Vorschau zeigt dir zuerst die geplante Aktion.
 - **Eigenes KI-Backend:** Nutze Emets optionalen lokalen API-Server auch mit kompatiblen Programmen und Code-Editoren. Der Server ist anfangs ausgeschaltet.
 
@@ -65,14 +65,19 @@ Für Sprachgespräche gibt es den freihändigen Dialog: Emet hört zu, antwortet
 - **Browser und Mac-Werkzeuge:** Recherchiere neben dem Chat, arbeite mit Dateien und nutze freigegebene Mac-Funktionen. Vor sensiblen Aktionen und Veröffentlichungen fragt Emet nach.
 - **Sprache, Routinen und Erweiterungen:** Diktiere, lass dir Antworten vorlesen, richte wiederkehrende Aufgaben ein und ergänze Skills oder MCP-Werkzeuge.
 
-## Neu in Emet Mac 1.0.111
+## Neu in Emet Mac 1.0.112
 
-### Längere Projekte fortsetzen
+### Projekte Schritt für Schritt fortsetzen
 
-- Mit „Mach Punkt 2“ kannst du direkt auf eine nummerierte Liste Bezug nehmen. Emet liest gezielt Codezeilen und zeigt lange Befehle und Änderungen in einer scrollbaren Vorschau.
-- Du kannst einen Auftrag stoppen und wieder aufnehmen. Ein Doppelklick startet ihn nur einmal.
-- Ab geschätzten **80 % des Kontextfensters** sichert Emet den laufenden Projektfaden nach dem aktuellen Schritt und arbeitet in einem neuen Faden weiter. Bei einem Kontextfehler oder einer fehlgeschlagenen Zusammenfassung kann der Nachfolger den lokal gesicherten Verlauf abschnittsweise nachlesen. Normale Chats behalten ihren Grenzwert.
-- Du kannst einen Projektordner zum Lesen auswählen. Terminal- und GitHub-Freigaben lassen sich widerrufen. Emet trennt Lesen und Schreiben, fragt bei einzelnen Vault-Änderungen nach und sucht gezielt nach dem aktuellen Projektstand.
+- Der Projektmanager stellt Aufträge in eine Warteschlange. Sobald ein Arbeitspaket erfolgreich abgeschlossen ist, beginnt das nächste. Eine ausstehende Entscheidung oder ein Fehler bleibt sichtbar. Für eine feste Reihenfolge schreibe „Bearbeite nacheinander“ und gib die Schritte als nummerierte Liste an.
+- „Mach weiter, wo der letzte Faden aufgehört hat“ greift den letzten passenden Arbeitsstand auf. Aus einem Unterfaden kannst du offene Aufgaben an den Projektmanager für einen Folgefaden übergeben.
+- Jeder Unterfaden zeigt verwendete und freie Tokens sowie die Übergabegrenze. Emet kennzeichnet Schätzungen. Bei aktivierter automatischer Übergabe wechseln Projektfäden ab 80 % nach dem laufenden Schritt. Für normale Chats gilt deine Einstellung.
+
+### Freigaben im Projekt behalten
+
+- Öffentliche Websuche und Seitenlesen kannst du einmal für ein Projekt erlauben. Die Freigabe gilt über mehrere Domains, Fäden und Neustarts hinweg.
+- Mit „Für das Projekt merken“ gilt die Dateifreigabe auch für neue Unterordner im bestätigten Arbeitsordner. Lokale Terminalprüfungen haben eine eigene Projektfreigabe. Die Rechte kannst du unter „Vertrauen“ widerrufen oder „Immer fragen“ wählen.
+- Repository-Lesen und Schreiben bleiben getrennt. Jede Änderung im Repository braucht eine eigene Bestätigung. Neue Bereiche, sensible Befehle, Uploads und Veröffentlichungen brauchen eine gesonderte Zustimmung.
 
 ### Kontext passend zum Modell wählen
 
